@@ -1,0 +1,64 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #fce4ec; /* Fundo rosa claro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 500px;
+    /* ESSENCIAL: Permite que elementos internos (o botão 'Não') se movam */
+    position: relative; 
+    /* Define uma altura mínima para o botão ter espaço para se mover */
+    min-height: 300px; 
+}
+
+h1 {
+    color: #e91e63; /* Cor da pergunta */
+    margin-bottom: 50px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.yes {
+    background-color: #4caf50;
+    color: white;
+    margin-right: 15px;
+}
+
+.no {
+    background-color: #f44336;
+    color: white;
+    /* ESSENCIAL: Permite o movimento pelo JS */
+    position: absolute; 
+    left: 200px; /* Posição inicial no container */
+    top: 180px; /* Posição inicial no container */
+    z-index: 10;
+}
+
+/* Esconde o resultado e o loader no início */
+#resultContainer, #heartLoader {
+    display: none; 
+    margin-top: 30px;
+}
+
+#resultContainer h2 {
+    color: #4caf50;
+}
